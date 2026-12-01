@@ -304,19 +304,15 @@
               <div id="navDropdown" class="smooth-dropdown absolute right-0 mt-2.5 w-60 rounded-2xl glass-card border border-white/20 shadow-2xl overflow-hidden py-1.5">
                 <button type="button" data-nav="home" class="smooth-btn w-full text-right px-4 py-3 text-sm font-bold text-white hover:bg-white hover:text-obsidian flex items-center justify-between">
                   <span>دەستپێک</span>
-               
                 </button>
                 <button type="button" data-nav="reservation" class="smooth-btn w-full text-right px-4 py-3 text-sm font-bold text-white hover:bg-white hover:text-obsidian flex items-center justify-between border-t border-white/10">
                   <span>تۆمارکرنا ناڤی</span>
-                  
                 </button>
                 <button type="button" data-nav="services" class="smooth-btn w-full text-right px-4 py-3 text-sm font-bold text-white hover:bg-white hover:text-obsidian flex items-center justify-between border-t border-white/10">
                   <span>خزمەتگوزاری و نرخ</span>
-                
                 </button>
                 <button type="button" data-nav="footer" class="smooth-btn w-full text-right px-4 py-3 text-sm font-bold text-white hover:bg-white hover:text-obsidian flex items-center justify-between border-t border-white/10">
                   <span>ناڤونیشان و پەیوەندی</span>
-                 
                 </button>
               </div>
             </div>
@@ -340,7 +336,7 @@
       <section id="homeHero" class="smooth-view flex-1 min-h-[calc(100vh-4.5rem)] flex flex-col justify-end items-center px-4 pb-16 sm:pb-20">
         <div class="w-full max-w-md space-y-4">
           <p class="text-center text-sm sm:text-base font-medium text-ivory/95 tracking-wide">
-            <span>شەمبی - پێنج شەمب</span>
+            <span>شەمبی هەتا پێنج شەمب</span>
             <span class="mx-2 text-gold/75">|</span>
             <span class="text-gold font-semibold tabular-nums" dir="ltr">00:00 - 15:00</span>
           </p>
@@ -359,7 +355,7 @@
               id="btnServices"
               class="smooth-btn flex-1 py-3.5 px-4 rounded-xl glass-card border border-gold/65 text-gold text-sm sm:text-base font-bold hover:bg-gold hover:text-obsidian hover:shadow-lg hover:shadow-gold/20 text-center"
             >
-              خزمەتگوزاری ببینە
+              خزمەتگوزاریا ببینە
             </button>
           </div>
         </div>
@@ -398,7 +394,7 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
               </svg>
             </div>
-            <p class="font-serif text-xl sm:text-2xl font-bold text-gold">سوپاس بۆ تە، ناڤێ تە هاتە تۆمارکرن</p>
+            <p class="font-serif text-xl sm:text-2xl font-bold text-gold">سوپاس بۆ تە ناڤێ تە هاتە تۆمارکرن</p>
             <p id="resultText" class="text-sm text-ivory/90"></p>
             <button
               type="button"
@@ -577,7 +573,6 @@
                 >
                   نویکرن
                 </button>
-
               </div>
             </div>
 
@@ -598,6 +593,20 @@
               </button>
             </div>
 
+            <!-- Arama Çubuğu -->
+            <div class="relative">
+              <input
+                type="search"
+                id="panelSearchInput"
+                placeholder="لێگەڕیان ب ناڤ یان ژمارا مۆبایلێ..."
+                class="w-full rounded-xl glass-card border border-white/15 focus:border-gold pr-10 pl-4 py-2.5 text-sm text-ivory placeholder:text-muted outline-none transition-colors"
+              />
+              <svg class="w-4 h-4 text-gold absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.2" y2="16.2" />
+              </svg>
+            </div>
+
             <div id="panelStatusMsg" class="hidden rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-xs sm:text-sm font-semibold text-red-300"></div>
             <div id="panelLoading" class="glass-card border border-white/10 rounded-2xl p-6 text-center text-sm text-muted">
               ناڤ دهێنە وەرگرتن...
@@ -612,10 +621,38 @@
     </main>
   </div>
 
-  <!-- Footer: Location & Contact en sağ köşede, Copyright ortada -->
+  <!-- Footer: Sol tarafta yan yana orta boy Instagram & TikTok, sağ tarafta Location & Contact, Copyright ortada -->
   <footer id="siteFooter" class="bg-obsidian border-t border-white/15 pt-8 pb-6 px-4 sm:px-6 relative z-20 font-sans" dir="ltr">
     <div class="max-w-5xl mx-auto">
-      <div class="pb-7 flex justify-end">
+      <div class="pb-7 flex items-start justify-between gap-4">
+        <div class="flex items-center gap-2.5 pt-0.5">
+          <a
+            href="https://www.instagram.com/jehat.kuchar"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="smooth-btn w-10 h-10 rounded-xl glass-card border border-white/20 text-ivory hover:border-gold hover:text-gold flex items-center justify-center"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+
+          <a
+            href="https://www.tiktok.com/@jehathajani"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+            class="smooth-btn w-10 h-10 rounded-xl glass-card border border-white/20 text-ivory hover:border-gold hover:text-gold flex items-center justify-center"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+            </svg>
+          </a>
+        </div>
+
         <div class="space-y-2 text-right">
           <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">
             ناڤ و نیشان
@@ -629,8 +666,8 @@
           </p>
 
           <p class="pt-0.5">
-            <a href="tel:07500000000" class="smooth-btn inline-block text-sm font-semibold tracking-wider text-white hover:text-gold tabular-nums">
-              0750 000 0000
+            <a  class="smooth-btn inline-block text-sm font-semibold tracking-wider text-white hover:text-gold tabular-nums">
+              0750 768 4267
             </a>
           </p>
         </div>
@@ -677,6 +714,7 @@
     const panelRefreshBtn = document.getElementById('panelRefreshBtn');
     const panelTabQueue = document.getElementById('panelTabQueue');
     const panelTabDone = document.getElementById('panelTabDone');
+    const panelSearchInput = document.getElementById('panelSearchInput');
     const panelStatusMsg = document.getElementById('panelStatusMsg');
     const panelLoading = document.getElementById('panelLoading');
     const panelItemsList = document.getElementById('panelItemsList');
@@ -911,6 +949,9 @@
     if (panelTabDone) {
       panelTabDone.addEventListener('click', () => setPanelFilter('Tamamlandı'));
     }
+    if (panelSearchInput) {
+      panelSearchInput.addEventListener('input', renderPanelList);
+    }
 
     function updatePanelCounts() {
       const w = panelCustomers.filter(item => item.durum !== 'Tamamlandı').length;
@@ -930,12 +971,33 @@
     function renderPanelList() {
       if (!panelItemsList || !panelEmpty) return;
 
-      const filtered = panelCustomers.filter(item => {
-        if (panelFilter === 'Tamamlandı') {
-          return item.durum === 'Tamamlandı';
-        }
-        return item.durum !== 'Tamamlandı';
-      });
+      const tabItems = panelCustomers
+        .filter(item => {
+          if (panelFilter === 'Tamamlandı') {
+            return item.durum === 'Tamamlandı';
+          }
+          return item.durum !== 'Tamamlandı';
+        })
+        .map((customer, index) => ({
+          customer,
+          queueNumber: index + 1
+        }));
+
+      const query = panelSearchInput ? panelSearchInput.value.trim().toLowerCase() : '';
+      const cleanPhoneQuery = query.replace(/\s+/g, '');
+
+      const filtered = query
+        ? tabItems.filter(({ customer }) => {
+            const nameVal = String(customer.name || '').toLowerCase();
+            const phoneVal = String(customer.phone || '').toLowerCase();
+            const cleanPhoneVal = phoneVal.replace(/\s+/g, '');
+            return (
+              nameVal.includes(query) ||
+              phoneVal.includes(query) ||
+              (cleanPhoneQuery && cleanPhoneVal.includes(cleanPhoneQuery))
+            );
+          })
+        : tabItems;
 
       panelItemsList.innerHTML = '';
 
@@ -948,7 +1010,7 @@
       panelEmpty.classList.add('hidden');
       panelItemsList.classList.remove('hidden');
 
-      filtered.forEach((customer, idx) => {
+      filtered.forEach(({ customer, queueNumber }) => {
         const isDone = customer.durum === 'Tamamlandı';
         const row = document.createElement('div');
         row.className = 'glass-card border border-white/15 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3';
@@ -961,7 +1023,7 @@
         row.innerHTML = `
           <div class="space-y-1">
             <div class="flex items-center gap-2.5">
-              <span class="px-2.5 py-0.5 rounded-lg bg-gold/15 border border-gold/40 text-gold text-xs font-bold tabular-nums">#${idx + 1}</span>
+              <span class="px-2.5 py-0.5 rounded-lg bg-gold/15 border border-gold/40 text-gold text-xs font-bold tabular-nums">#${queueNumber}</span>
               <span class="text-base font-bold text-ivory">${safeName}</span>
             </div>
             <div class="flex flex-wrap items-center gap-3 text-xs text-muted tabular-nums">
